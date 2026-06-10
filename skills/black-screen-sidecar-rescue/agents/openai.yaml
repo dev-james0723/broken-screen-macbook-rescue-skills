@@ -1,0 +1,4 @@
+interface:
+  display_name: "Black-Screen Sidecar Rescue"
+  short_description: "Recover a broken-screen Mac with iPad Sidecar"
+  default_prompt: "Use $black-screen-sidecar-rescue to build a local Mac rescue automation for a broken-screen MacBook and iPad Sidecar."
